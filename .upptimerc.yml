@@ -30,9 +30,6 @@ sites:
   - name: Push Notification
     url: https://api.eitri.tech/push-notification-eitri-shop-api/health
     maxResponseTime: 5000
-  - name: Valkyrie API
-    url: https://api.eitri.tech/eitri-valkyrie-api/health
-    maxResponseTime: 5000
   - name: Analytics
     url: https://api.eitri.tech/analytics/health
     maxResponseTime: 5000
@@ -42,9 +39,6 @@ sites:
   - name: Eitri Hugin
     url: https://api.eitri.tech/eitri-hugin-api/health
     maxResponseTime: 5000
-  - name: Eitri Content (ECS)
-    url: https://beta-content.eitri.tech/admin
-    maxResponseTime: 20000
   - name: Eitri Content (K8s)
     url: https://api.eitri.tech/eitri-content/health
     maxResponseTime: 5000

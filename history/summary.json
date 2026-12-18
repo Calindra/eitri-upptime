@@ -183,32 +183,6 @@
     "dailyMinutesDown": {}
   },
   {
-    "name": "Valkyrie API",
-    "url": "https://api.eitri.tech/eitri-valkyrie-api/health",
-    "icon": "https://icons.duckduckgo.com/ip3/api.eitri.tech.ico",
-    "slug": "valkyrie-api",
-    "status": "down",
-    "uptime": "98.17%",
-    "uptimeDay": "0.00%",
-    "uptimeWeek": "17.17%",
-    "uptimeMonth": "80.94%",
-    "uptimeYear": "98.33%",
-    "time": 88,
-    "timeDay": 35,
-    "timeWeek": 81,
-    "timeMonth": 103,
-    "timeYear": 88,
-    "dailyMinutesDown": {
-      "2026-12-18": 224,
-      "2026-12-17": 1440,
-      "2026-12-16": 1440,
-      "2026-12-15": 1440,
-      "2026-12-14": 1440,
-      "2026-12-13": 1440,
-      "2026-12-12": 925
-    }
-  },
-  {
     "name": "Analytics",
     "url": "https://api.eitri.tech/analytics/health",
     "icon": "https://icons.duckduckgo.com/ip3/api.eitri.tech.ico",
@@ -260,24 +234,6 @@
     "timeWeek": 91,
     "timeMonth": 101,
     "timeYear": 84,
-    "dailyMinutesDown": {}
-  },
-  {
-    "name": "Eitri Content (ECS)",
-    "url": "https://beta-content.eitri.tech/admin",
-    "icon": "https://icons.duckduckgo.com/ip3/beta-content.eitri.tech.ico",
-    "slug": "eitri-content-ecs",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 321,
-    "timeDay": 235,
-    "timeWeek": 384,
-    "timeMonth": 376,
-    "timeYear": 321,
     "dailyMinutesDown": {}
   },
   {
